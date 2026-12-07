@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registration | FS3 Group5</title>
+    <link rel="stylesheet" href="./asset/css/style.css">
+</head>
+<body>
+
+<header>
+    <div class="logo">
+        <img src="./img/website logo.jpg" alt="FS3 Group5 Logo">
+        <h2>FS3 Group5 Tutorial Centre</h2>
+    </div>
+
+    <button class="menu-btn" onclick="toggleMenu()">☰</button>
+
+    <nav id="navMenu">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="subjects.html">Subjects</a>
+        <a href="timetable.html">Timetable</a>
+        <a href="fees.html">Fees</a>
+        <a href="register.html">Register</a>
+        <a href="contact.html">Contact</a>
+    </nav>
+</header>
+
+<section class="page-title">
+    <h1>Student Registration</h1>
+    <p>Fill in the form below to register.</p>
+</section>
+
+<section class="container">
+
+    <form id="registrationForm">
+
+        <label for="name">Full Name</label>
+        <input type="text" id="name" placeholder="Enter your full name" required>
+
+        <label for="email">Email Address</label>
+        <input type="email" id="email" placeholder="Enter your email" required>
+
+        <label for="phone">Phone Number</label>
+        <input type="tel" id="phone" placeholder="Enter your phone number" required>
+
+        <label>Select Your Subjects</label>
+
+        <div>
+            <input type="checkbox" name="subject" value="Mathematics" id="math">
+            <label for="math">Mathematics</label>
+        </div>
+
+        <div>
+            <input type="checkbox" name="subject" value="English Language" id="english">
+            <label for="english">English Language</label>
+        </div>
+
+        <div>
+            <input type="checkbox" name="subject" value="Physics" id="physics">
+            <label for="physics">Physics</label>
+        </div>
+
+        <div>
+            <input type="checkbox" name="subject" value="Chemistry" id="chemistry">
+            <label for="chemistry">Chemistry</label>
+        </div>
+
+        <div>
+            <input type="checkbox" name="subject" value="Computer Science" id="computer">
+            <label for="computer">Computer Science</label>
+        </div>
+
+        <label for="message">Additional Information</label>
+        <textarea id="message" placeholder="Write a message (optional)"></textarea>
+
+        <button type="submit" class="btn">Submit Registration</button>
+
+        <p id="formMessage"></p>
+
+    </form>
+
+</section>
+
+<footer>
+    <p>&copy; <span id="year"></span> FS3 Group5 Tutorial Centre. All rights reserved.</p>
+</footer>
+
+<script src="./asset/script/script.js"></script>
+</body>
+</html>
